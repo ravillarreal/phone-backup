@@ -89,3 +89,7 @@ Usa VAAPI y elige solo el primer dispositivo que pueda codificar AV1:
 
 En NVIDIA o en GPUs sin AV1 usa la CPU. Si la GPU falla con un video, ese video
 se hace con la CPU.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
